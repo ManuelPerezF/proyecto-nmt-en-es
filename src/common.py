@@ -5,7 +5,7 @@ import numpy as np
 import torch
 
 from .config import SEED
-from .data import build_vocabs, check_audit, download_spa, load_and_split
+from .data import build_vocabs, check_audit, load_and_split
 from .persistence import get_save_dir
 
 
@@ -29,7 +29,7 @@ def setup(data_dir="data"):
     save_dir = get_save_dir()
     print(f"Carpeta de checkpoints: {save_dir}")
 
-    spa_path = download_spa(data_dir)
+    spa_path = os.path.join(data_dir, "spa.txt")
     train_pairs, val_pairs, test_pairs, test_hash = load_and_split(spa_path)
     check_audit(train_pairs, val_pairs, test_pairs, test_hash, save_dir)
 
