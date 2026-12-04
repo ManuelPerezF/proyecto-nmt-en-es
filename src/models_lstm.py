@@ -73,7 +73,7 @@ class BiLSTMAttnSeq2Seq(nn.Module):
 
     def _init_decoding(self, src, src_len):
         enc_out, state = self.encoder(src, src_len)
-        src_mask = src != PAD_IDX
+        src_mask = (src != PAD_IDX) & (src != EOS_IDX)
         keys = self.decoder.attention.project_keys(enc_out)
         attn_vec = enc_out.new_zeros(src.size(0), self.decoder.hid_dim)
         return enc_out, state, src_mask, keys, attn_vec

@@ -1,9 +1,3 @@
-# Datos
-data/
-spa.txt
-spa-eng.zip
-_about.txt
-
 # Checkpoints y resultados locales
 checkpoints/
 *.pt
