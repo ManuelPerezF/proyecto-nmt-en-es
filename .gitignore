@@ -1,5 +1,4 @@
 # Checkpoints y resultados locales
-checkpoints/
 *.pt
 *.pt.tmp
 

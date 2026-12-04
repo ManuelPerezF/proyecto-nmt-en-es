@@ -27,7 +27,7 @@ def setup(data_dir="data"):
     print(f"Dispositivo: {device}" + (f" ({torch.cuda.get_device_name(0)})" if device.type == "cuda" else ""))
 
     save_dir = get_save_dir()
-    print(f"Carpeta de checkpoints: {save_dir}")
+    print(f"Carpeta de checkpoints: {os.path.relpath(save_dir)}")
 
     spa_path = os.path.join(data_dir, "spa.txt")
     train_pairs, val_pairs, test_pairs, test_hash = load_and_split(spa_path)

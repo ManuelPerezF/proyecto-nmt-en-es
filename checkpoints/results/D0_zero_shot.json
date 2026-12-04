@@ -1,0 +1,26 @@
+{
+  "val_bleu": {
+    "bleu_global": 54.21412828821461,
+    "bleu_media": 54.39835210409663,
+    "bleu_larga": 42.84884472096327,
+    "chrf_global": 72.45586200505682,
+    "n_media": 3619,
+    "n_larga": 22
+  },
+  "test_bleu": {
+    "bleu_global": 55.569020199894645,
+    "bleu_media": 55.53631551342603,
+    "bleu_larga": 56.99426879213422,
+    "chrf_global": 73.10627465155454,
+    "n_media": 3611,
+    "n_larga": 31
+  },
+  "val_loss": {
+    "loss": 0.6997273351823773,
+    "perplexity": 2.0132037028062864
+  },
+  "test_loss": {
+    "loss": 0.6795786265814648,
+    "perplexity": 1.9730461678345175
+  }
+}
